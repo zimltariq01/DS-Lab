@@ -1,0 +1,46 @@
+// ILLUSTRATIVE DATA, not official or exact.
+// 30 made-up students: Matric percentage and Inter (FSc) percentage. Generated with a
+// simple rule (good Matric marks usually mean good Inter marks) plus random noise.
+// No row is a real student or a real board result. Replace `rows` with real records to use your own.
+export default {
+  id: 'grades',
+  name: { en: 'Matric vs Inter marks', ur: 'Matric vs Inter marks' },
+  note: {
+    en: 'Made-up class of 30 students, generated with a simple rule plus noise. Not real board results.',
+    ur: '30 students ki farzi class, saada usool aur random noise se bani. Asal board results nahi.',
+  },
+  x: { key: 'matric', label: { en: 'Matric (%)', ur: 'Matric (%)' }, min: 40, max: 100 },
+  y: { key: 'inter', label: { en: 'Inter (%)', ur: 'Inter (%)' }, min: 40, max: 100 },
+  rows: [
+    { matric: 73, inter: 66 },
+    { matric: 80, inter: 77 },
+    { matric: 82, inter: 77 },
+    { matric: 57, inter: 48 },
+    { matric: 71, inter: 72 },
+    { matric: 68, inter: 72 },
+    { matric: 78, inter: 79 },
+    { matric: 66, inter: 68 },
+    { matric: 93, inter: 86 },
+    { matric: 66, inter: 63 },
+    { matric: 82, inter: 76 },
+    { matric: 92, inter: 97 },
+    { matric: 68, inter: 66 },
+    { matric: 71, inter: 68 },
+    { matric: 80, inter: 83 },
+    { matric: 95, inter: 98 },
+    { matric: 88, inter: 75 },
+    { matric: 62, inter: 60 },
+    { matric: 90, inter: 81 },
+    { matric: 73, inter: 72 },
+    { matric: 86, inter: 78 },
+    { matric: 94, inter: 95 },
+    { matric: 62, inter: 72 },
+    { matric: 92, inter: 91 },
+    { matric: 74, inter: 70 },
+    { matric: 93, inter: 89 },
+    { matric: 94, inter: 91 },
+    { matric: 64, inter: 58 },
+    { matric: 56, inter: 57 },
+    { matric: 94, inter: 91 },
+  ],
+};
