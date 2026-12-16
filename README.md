@@ -3,6 +3,8 @@
 > Learn data science by playing with it. Short lessons, moving diagrams, Pakistani examples, in English and Roman Urdu.
 
 DS Lab is a free, interactive data science course that runs entirely in the browser. No backend, no sign-up, no tracking: all the maths is plain JavaScript and progress is saved on your own device.
+
+
 **Live Demo:** https://ds-lab-beige.vercel.app/
 
 
