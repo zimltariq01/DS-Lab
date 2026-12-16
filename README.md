@@ -79,20 +79,7 @@ npm run check        # lint + unit tests + build
 
 The first time you run the end-to-end tests, install a browser with `npx playwright install chromium` (or use an installed Chrome: `CHROME_PATH=/path/to/chrome npm run test:e2e`).
 
-## Deploy
 
-The build is a static folder (`dist/`) with relative paths, and hash routing means no server rewrites are needed.
-
-**Vercel (set up in CI).** `.github/workflows/ci.yml` runs lint, unit tests, the build and the end-to-end tests on every push and pull request. On a push to `main` it then deploys to Vercel, once you add three repository secrets (Settings → Secrets and variables → Actions):
-
-- `VERCEL_TOKEN`: create one at vercel.com → Account Settings → Tokens
-- `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`: run `npx vercel link` once in this folder and copy them from `.vercel/project.json`
-
-Without the secrets the deploy step is skipped and everything else still runs. You can also simply import the repo on vercel.com (framework preset: Vite).
-
-**Social previews.** `index.html` has Open Graph and Twitter tags using `public/og.png`. On Vercel the absolute URL is filled in automatically; elsewhere build with `SITE_URL=https://your-site.example npm run build`.
-
-**GitHub Pages or Netlify.** `.github/workflows/pages.yml` publishes to GitHub Pages when you run it by hand from the Actions tab (Settings → Pages → Source: GitHub Actions). For Netlify, use build command `npm run build` and publish directory `dist`, or drag `dist/` onto app.netlify.com/drop.
 
 ## Project structure
 
